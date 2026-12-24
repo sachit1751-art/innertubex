@@ -30,7 +30,7 @@ dependencies {
     implementation("com.github.MetrolistGroup.innertubex:innertubex:0.4.1")
 }
 ```
-
+idk what this is
 ## Minimal Usage
 
 ```kotlin
